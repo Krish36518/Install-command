@@ -22,6 +22,39 @@ sudo dnf clean all
 sudo dnf update -y libstdc++ glibc --nogpgcheck
 
 # 4. Install all VLSI dependencies (Shells, 32-bit libs, and X11)
+sudo dnf install -y --nogpgcheck \
+tcsh ksh redhat-lsb-core compat-openssl10 apr-util apr-util.i686 \
+mesa-libGLU mesa-libGLU.i686 mesa-libGL.i686 \
+libXp libXp.i686 libXrender.i686 libXext.i686 \
+libXtst.i686 libXi.i686 libXft.i686 \
+libXmu.i686 libXpm.i686 libXScrnSaver libXScrnSaver.i686 \
+libnsl libnsl.i686 ncurses-compat-libs ncurses-compat-libs.i686 \
+glibc-devel glibc-devel.i686 libstdc++.i686 elfutils-libelf-devel \
+libxcrypt-compat
+
+# 5. Fix the "libssl.so" error by creating symbolic links
+sudo ln -sf /usr/lib64/libssl.so.10 /usr/lib64/libssl.so
+sudo ln -sf /usr/lib64/libcrypto.so.10 /usr/lib64/libcrypto.so
+
+# 6. Refresh library cache
+sudo ldconfig
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Note: libxcrypt-compat has been removed per your request
 
 sudo dnf install -y --nogpgcheck \
@@ -39,5 +72,4 @@ sudo ln -sf /usr/lib64/libcrypto.so.10 /usr/lib64/libcrypto.so
 
 # 6. Refresh library cache
 sudo ldconfig
- dnf list available libxcrypt\*
-sudo dnf install -y libxcrypt* --nogpgcheck
+
