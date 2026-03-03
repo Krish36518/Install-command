@@ -64,7 +64,9 @@ sudo ldconfig
 
 10.Now up terminal in home/install and run theses commands (one by one) to open your cadence-
 csh
+
 source cshrc
+
 virtuoso &
 
    
