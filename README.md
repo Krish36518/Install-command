@@ -2,7 +2,8 @@ In this you will see step by step Procedure for installing and setting up CADENC
 
 1.Make sure you have your license and hostname ready.
 
-2.Install Cadence from the link below-
+2.Install Cadence from the link below-(Request access, will open it in sometime)
+https://drive.google.com/file/d/1TjjdglRMZiv-XTUaJbDwAqKHSvExdJvz/view?ts=69969daf
 
 3.Make a directory "install" in - other locations - home - install
 
